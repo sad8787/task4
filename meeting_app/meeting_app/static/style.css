@@ -1,0 +1,72 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #f5f6f8;
+    margin: 0;
+}
+
+.contenedor {
+    max-width: 720px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+textarea {
+    width: 100%;
+    margin: 8px 0 16px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #3b6ef6;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    button:disabled {
+        opacity: .6;
+        cursor: wait;
+    }
+
+.oculto {
+    display: none;
+}
+
+.error {
+    color: #c0392b;
+    background: #fdecea;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+
+#cargando {
+    margin-top: 16px;
+}
+
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 3px solid #ccc;
+    border-top-color: #3b6ef6;
+    border-radius: 50%;
+    animation: girar .8s linear infinite;
+    vertical-align: middle;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}

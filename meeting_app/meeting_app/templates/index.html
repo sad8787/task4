@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме встреч</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Резюме встреч</h1>
+
+        <label for="texto">Текст протокола встречи:</label>
+        <textarea id="texto" rows="10"
+                  placeholder="Вставьте сюда текст встречи..."></textarea>
+
+        <button id="btn-procesar">Обработать встречу</button>
+
+        <div id="cargando" class="oculto">
+            <span class="spinner"></span> Обработка...
+        </div>
+
+        <div id="error" class="error oculto"></div>
+
+        <section id="resultado" class="oculto">
+            <h2>Резюме встречи</h2>
+            <p id="resumen"></p>
+
+            <h2>Что уже сделано</h2>
+            <p id="sin-sdelano" class="oculto">
+                На встрече не упоминались готовые результаты.
+            </p>
+            <ul id="lista-sdelano"></ul>
+
+            <h2>Список задач</h2>
+            <p id="sin-tareas" class="oculto">
+                На этой встрече задач не обсуждали.
+            </p>
+            <ul id="lista-tareas"></ul>
+
+            <button id="btn-descargar" class="oculto">
+                Скачать отчёт (PDF)
+            </button>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
